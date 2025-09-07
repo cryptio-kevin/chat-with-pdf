@@ -33,10 +33,16 @@ poetry run python -c 'import langchain; import gradio; import unstructured; impo
    export CHROMA_PERSIST_DIR=./.chroma
    ```
 
-4. Run the Gradio app:
+4. Run the app:
 
    ```bash
-   poetry run python -m chat_with_pdf.app
+   poetry run chat-with-pdf
+   ```
+
+   Or:
+
+   ```bash
+   poetry run python -m chat_with_pdf
    ```
 
 5. In the UI:

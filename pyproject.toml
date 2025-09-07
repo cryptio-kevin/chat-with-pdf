@@ -32,6 +32,9 @@ packages = [
     {include = "chat_with_pdf", from = "src"}
 ]
 
+[project.scripts]
+chat-with-pdf = "chat_with_pdf.app:main"
+
 [tool.poetry.group.dev.dependencies]
 ruff = "^0.12.12"
 
