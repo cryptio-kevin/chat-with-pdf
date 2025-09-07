@@ -1,5 +1,17 @@
 .venv/
 __pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.DS_Store
+dist/
+build/
+*.egg-info/
+.ruff_cache/
+.chroma/
+.env
+.venv/
+__pycache__/
 *.pyc
 .DS_Store
 .pytest_cache/
